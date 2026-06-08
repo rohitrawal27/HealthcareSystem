@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "wlvebM0MGGeRpwkg37+mwHWdUMuHDZJxSy15dAcWTqo=",
+  "Source": "Healthcare.Claim.Presentation",
+  "BasePath": "_content/Healthcare.Claim.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

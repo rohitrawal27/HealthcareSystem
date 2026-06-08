@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "iv/Q2MlcuFnLb6+Da8zCsyjdgXEdc9O22JBgVQ0hCok=",
+  "Source": "Healthcare.Gateway",
+  "BasePath": "_content/Healthcare.Gateway",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

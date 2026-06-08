@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "x+gPte4KHZP7p9K6zdN/0Q5TNrq2BzSkFce0l8PXI8g=",
+  "Source": "Healthcare.NotificationService",
+  "BasePath": "_content/Healthcare.NotificationService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

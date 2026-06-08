@@ -1,0 +1,49 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Healthcare.Notification.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Healthcare.Notification.Application": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Notification.Infrastructure.dll": {}
+        }
+      },
+      "Healthcare.Notification.Application/1.0.0": {
+        "dependencies": {
+          "Healthcare.Notification.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Notification.Application.dll": {}
+        }
+      },
+      "Healthcare.Notification.Domain/1.0.0": {
+        "runtime": {
+          "Healthcare.Notification.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Healthcare.Notification.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Notification.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Notification.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

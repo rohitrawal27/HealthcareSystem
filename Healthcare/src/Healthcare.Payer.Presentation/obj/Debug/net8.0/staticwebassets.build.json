@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "cZ7HU8zIUMcOP9ILufzLtTRxB6GwTm+R0BnElOecmpo=",
+  "Source": "Healthcare.Payer.Presentation",
+  "BasePath": "_content/Healthcare.Payer.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

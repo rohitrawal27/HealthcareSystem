@@ -1,0 +1,63 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Healthcare.Transaction.Presentation/1.0.0": {
+        "dependencies": {
+          "Healthcare.Transaction.Application": "1.0.0",
+          "Healthcare.Transaction.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Transaction.Presentation.dll": {}
+        }
+      },
+      "Healthcare.Transaction.Application/1.0.0": {
+        "dependencies": {
+          "Healthcare.Transaction.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Transaction.Application.dll": {}
+        }
+      },
+      "Healthcare.Transaction.Domain/1.0.0": {
+        "runtime": {
+          "Healthcare.Transaction.Domain.dll": {}
+        }
+      },
+      "Healthcare.Transaction.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Healthcare.Transaction.Application": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Transaction.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Healthcare.Transaction.Presentation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Transaction.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Transaction.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Transaction.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

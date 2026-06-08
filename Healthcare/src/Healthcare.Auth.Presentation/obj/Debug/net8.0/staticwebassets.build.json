@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "iDxvjrNvyXL1eXRolTrgw2xLrVkWDzGBxLM0PPxPgM0=",
+  "Source": "Healthcare.Auth.Presentation",
+  "BasePath": "_content/Healthcare.Auth.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "CTSnJ5uFYlcHbp/8vWipjJi9wGSpzIVqPuCuLTGm0mA=",
+  "Source": "Healthcare.Notification.Presentation",
+  "BasePath": "_content/Healthcare.Notification.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

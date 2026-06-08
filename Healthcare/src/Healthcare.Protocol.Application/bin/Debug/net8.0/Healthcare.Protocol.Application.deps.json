@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Healthcare.Protocol.Application/1.0.0": {
+        "dependencies": {
+          "Healthcare.Protocol.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Protocol.Application.dll": {}
+        }
+      },
+      "Healthcare.Protocol.Domain/1.0.0": {
+        "runtime": {
+          "Healthcare.Protocol.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Healthcare.Protocol.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Protocol.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

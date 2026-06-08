@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Healthcare.Drug.Application/1.0.0": {
+        "dependencies": {
+          "Healthcare.Drug.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Drug.Application.dll": {}
+        }
+      },
+      "Healthcare.Drug.Domain/1.0.0": {
+        "runtime": {
+          "Healthcare.Drug.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Healthcare.Drug.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Drug.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

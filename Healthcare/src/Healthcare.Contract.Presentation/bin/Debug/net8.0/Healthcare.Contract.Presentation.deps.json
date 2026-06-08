@@ -1,0 +1,63 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Healthcare.Contract.Presentation/1.0.0": {
+        "dependencies": {
+          "Healthcare.Contract.Application": "1.0.0",
+          "Healthcare.Contract.Infrastructure": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Contract.Presentation.dll": {}
+        }
+      },
+      "Healthcare.Contract.Application/1.0.0": {
+        "dependencies": {
+          "Healthcare.Contract.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Contract.Application.dll": {}
+        }
+      },
+      "Healthcare.Contract.Domain/1.0.0": {
+        "runtime": {
+          "Healthcare.Contract.Domain.dll": {}
+        }
+      },
+      "Healthcare.Contract.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Healthcare.Contract.Application": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Contract.Infrastructure.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Healthcare.Contract.Presentation/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Contract.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Contract.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Contract.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

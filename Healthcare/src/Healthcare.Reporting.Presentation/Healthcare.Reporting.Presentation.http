@@ -1,0 +1,6 @@
+@Healthcare.Reporting.Presentation_HostAddress = http://localhost:5140
+
+GET {{Healthcare.Reporting.Presentation_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

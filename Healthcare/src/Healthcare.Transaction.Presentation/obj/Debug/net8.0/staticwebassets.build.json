@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "aMF9a7+FrfwN9v+IRrEORqPOxLSAWo8cLxoTCQAhdHQ=",
+  "Source": "Healthcare.Transaction.Presentation",
+  "BasePath": "_content/Healthcare.Transaction.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

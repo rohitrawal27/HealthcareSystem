@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Healthcare.Payer.Application/1.0.0": {
+        "dependencies": {
+          "Healthcare.Payer.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Payer.Application.dll": {}
+        }
+      },
+      "Healthcare.Payer.Domain/1.0.0": {
+        "runtime": {
+          "Healthcare.Payer.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Healthcare.Payer.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Payer.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

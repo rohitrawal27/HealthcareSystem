@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "mJwCjAf/wYLP+mzrkTPEJ5R0dLwLDgp1lMPzrfh+c8Q=",
+  "Source": "Healthcare.AppointmentService",
+  "BasePath": "_content/Healthcare.AppointmentService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\Healthcare.Decision.Presentation.props" />
+</Project>

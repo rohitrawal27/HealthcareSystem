@@ -1,0 +1,49 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Healthcare.Public.Infrastructure/1.0.0": {
+        "dependencies": {
+          "Healthcare.Public.Application": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Public.Infrastructure.dll": {}
+        }
+      },
+      "Healthcare.Public.Application/1.0.0": {
+        "dependencies": {
+          "Healthcare.Public.Domain": "1.0.0"
+        },
+        "runtime": {
+          "Healthcare.Public.Application.dll": {}
+        }
+      },
+      "Healthcare.Public.Domain/1.0.0": {
+        "runtime": {
+          "Healthcare.Public.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Healthcare.Public.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Public.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Healthcare.Public.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

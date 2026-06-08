@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "8YQXiZiZVT8BPVm0IhvHkK0pdfQPCugJZhCYqsvNQAw=",
+  "Source": "Healthcare.Client.Presentation",
+  "BasePath": "_content/Healthcare.Client.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

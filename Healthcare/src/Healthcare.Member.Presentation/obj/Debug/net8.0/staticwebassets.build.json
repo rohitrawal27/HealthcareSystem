@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "eI2QnhUX7kTAtB3B5KGPKzvExTbQ3DRLKSrt7cMQxDo=",
+  "Source": "Healthcare.Member.Presentation",
+  "BasePath": "_content/Healthcare.Member.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

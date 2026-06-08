@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "m5eXsAEb8UcmD37KYfY0ILRU5EXfUjpOSOkAOzlsGoU=",
+  "Source": "Healthcare.Decision.Presentation",
+  "BasePath": "_content/Healthcare.Decision.Presentation",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

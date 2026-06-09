@@ -206,6 +206,8 @@ Project("{E24C65DC-7377-472B-9ABA-BC803B73C61A}") = "Healthcare-UI", "Healthcare
 		SlnRelativePath = "Healthcare-UI\"
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Healthcare.Tests", "src\Healthcare.Tests\Healthcare.Tests.csproj", "{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -576,6 +578,10 @@ Global
 		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Release|Any CPU.ActiveCfg = Debug|Any CPU
 		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -671,6 +677,7 @@ Global
 		{89D930F0-9FFD-4CC5-AD77-E64AD5D018B6} = {97DB003A-8AA5-4C64-BF59-856BAB95EB08}
 		{08D84471-3A0C-4409-AEEF-243A758CEF59} = {97DB003A-8AA5-4C64-BF59-856BAB95EB08}
 		{A54CCDFA-9988-4DCD-942C-6A4083DFC993} = {97DB003A-8AA5-4C64-BF59-856BAB95EB08}
+		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F} = {97DB003A-8AA5-4C64-BF59-856BAB95EB08}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {014209A6-A22F-4AFB-92AD-0D0AE41C61BB}

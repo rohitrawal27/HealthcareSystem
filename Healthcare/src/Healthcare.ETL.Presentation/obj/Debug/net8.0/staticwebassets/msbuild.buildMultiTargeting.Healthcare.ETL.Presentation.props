@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Healthcare.ETL.Presentation.props" />
-</Project>

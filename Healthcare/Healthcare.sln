@@ -1,4 +1,4 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
@@ -575,9 +575,7 @@ Global
 		{A54CCDFA-9988-4DCD-942C-6A4083DFC993}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{A54CCDFA-9988-4DCD-942C-6A4083DFC993}.Release|Any CPU.Build.0 = Release|Any CPU
 		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Release|Any CPU.ActiveCfg = Debug|Any CPU
-		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Release|Any CPU.Build.0 = Debug|Any CPU
+		{4BE696FB-7FA1-4939-A5C4-D6E5C8E9C8AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{BF8851CA-1676-4E9B-A8EA-9FF6CE408B6F}.Release|Any CPU.ActiveCfg = Release|Any CPU

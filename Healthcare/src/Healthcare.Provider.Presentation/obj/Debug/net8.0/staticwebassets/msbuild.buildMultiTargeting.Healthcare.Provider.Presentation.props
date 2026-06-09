@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Healthcare.Provider.Presentation.props" />
-</Project>

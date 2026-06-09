@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\Healthcare.Public.Presentation.props" />
-</Project>

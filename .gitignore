@@ -1,0 +1,16 @@
+################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Healthcare/.vs/Healthcare/FileContentIndex/6ee903fa-9d52-40c4-9f35-cdb0f8eaf232.vsidx
+/Healthcare/.vs
+/Healthcare/src/Healthcare.Tests/bin/Debug/net8.0
+/Healthcare/src/Healthcare.Tests/obj
+*.json
+
+# Ignore all bin and obj folders
+bin/
+obj/
+**/bin/
+**/obj/
+

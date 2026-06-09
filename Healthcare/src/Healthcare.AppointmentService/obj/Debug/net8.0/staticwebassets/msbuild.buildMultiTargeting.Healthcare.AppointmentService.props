@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Healthcare.AppointmentService.props" />
-</Project>
